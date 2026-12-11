@@ -1,6 +1,6 @@
 # Loss of plasticity under changing friction: PPO vs PPO + continual backpropagation
 
-RL course project (Priyansh Pal, Roll No. 2023403). We reproduced, at reduced scale, the changing-friction Ant experiment of Dohare et al., *Loss of plasticity in deep continual learning* (Nature 632, 768-774, 2024), added a control arm and a CBP replacement-rate test, and built our own car simulator as an extension.
+RL course project (Priyansh Pal, Roll No. 2023403). I reproduced, at reduced scale, the changing-friction Ant experiment of Dohare et al., *Loss of plasticity in deep continual learning* (Nature 632, 768-774, 2024), added a control arm and a CBP replacement-rate test, and built our own car simulator as an extension.
 
 **What is and is not ours.** PPO, continual backpropagation, the Ant friction environment and the base configs are the authors' code (https://github.com/shibhansh/loss-of-plasticity) and are *not* included here. This repository holds only our additions: the car environment, a small patch, a config generator, and the analysis scripts.
 
